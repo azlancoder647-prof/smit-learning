@@ -1,4 +1,7 @@
-//chapter 21-25 String methods
+// is file me 21 se 40 chapter ke Q/A hn 
+
+
+//chapter 21-25 Starts String methods
 
 
 //question 1
@@ -145,3 +148,117 @@
 // var text = "The quick brown fox jumps over the lazy dog";
 // var count = (text.match(/the/gi) || []).length;
 // alert("Text: " + text + "\nThere are " + count + " occurrences of the word 'the'.");
+
+
+//chapter 21-25 Ends String methods
+
+//chapter 26-30 Starts String methods
+
+// ==============================
+// Question 1
+// ==============================
+
+// var number1 = prompt("Enter a positive number");
+
+// number1 = parseFloat(number1);
+
+// document.write("<h2>Question 1</h2>");
+// document.write("Number: " + number1 + "<br>");
+// document.write("Round off value: " + Math.round(number1) + "<br>");
+// document.write("Floor value: " + Math.floor(number1) + "<br>");
+// document.write("Ceil value: " + Math.ceil(number1) + "<br>");
+
+
+// ==============================
+// Question 2
+// ==============================
+
+// var number2 = prompt("Enter a negative floating point number");
+
+// number2 = parseFloat(number2);
+
+// document.write("<h2>Question 2</h2>");
+// document.write("Number: " + number2 + "<br>");
+// document.write("Round off value: " + Math.round(number2) + "<br>");
+// document.write("Floor value: " + Math.floor(number2) + "<br>");
+// document.write("Ceil value: " + Math.ceil(number2) + "<br>");
+
+
+// ==============================
+// Question 3
+// ==============================
+
+// var number3 = prompt("Enter a number");
+
+// number3 = parseFloat(number3);
+
+// document.write("<h2>Question 3</h2>");
+// document.write("The absolute value of " + number3 + " is " + Math.abs(number3) + "<br>");
+
+
+// ==============================
+// Question 4
+// ==============================
+
+// var dice = Math.floor(Math.random() * 6) + 1;
+
+// document.write("<h2>Question 4</h2>");
+// document.write("Random dice value: " + dice + "<br>");
+
+
+// ==============================
+// Question 5
+// ==============================
+
+// var coin = Math.floor(Math.random() * 2) + 1;
+
+// document.write("<h2>Question 5</h2>");
+
+// if (coin == 1) {
+//     document.write("1 <br> Random coin value: Tails");
+// } else {
+//     document.write("2 <br> Random coin value: Heads");
+// }
+
+
+// ==============================
+// Question 6
+// ==============================
+
+// var randomNumber = Math.floor(Math.random() * 100) + 1;
+
+// document.write("<h2>Question 6</h2>");
+// document.write("Random number between 1 and 100: " + randomNumber);
+
+
+// ==============================
+// Question 7
+// ==============================
+
+// var weight = prompt("Enter your weight in kilograms");
+
+// weight = parseFloat(weight);
+
+// document.write("<h2>Question 7</h2>");
+// document.write("The weight of user is " + weight + " kilograms");
+
+
+// ==============================
+// Question 8
+// ==============================
+
+// var secretNumber = Math.floor(Math.random() * 10) + 1;
+
+// var userGuess = prompt("Enter a number between 1 and 10");
+
+// userGuess = parseInt(userGuess);
+
+// document.write("<h2>Question 8</h2>");
+
+// if (userGuess == secretNumber) {
+//     document.write("Congratulations! Your answer is correct.");
+// } else {
+//     document.write("Try again!");
+// }
+
+//chapter 26-30 Ends String methods

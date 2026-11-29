@@ -1,3 +1,6 @@
+// is file me 1 se le ke 20 chapter ke Q/A hn 
+
+
 // <---- chapter:1 Alert assignment ------> 
 
 // q1:- Write a script to greet your website visitor using JS alert

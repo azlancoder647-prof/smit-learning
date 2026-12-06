@@ -262,3 +262,156 @@
 // }
 
 //chapter 26-30 Ends String methods
+
+//chapter 31-34 starts here
+
+
+// ==========================================
+// Question 1 Answer
+// ==========================================
+// var currentDate = new Date();
+// document.write(currentDate + "<br><br>");
+
+
+// ==========================================
+// Question 2 Answer
+// ==========================================
+// var months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+// var now = new Date();
+// var currentMonth = months[now.getMonth()];
+// alert("Current month: " + currentMonth);
+
+
+// ==========================================
+// Question 3 Answer
+// ==========================================
+// var days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+// var today = new Date();
+// var currentDay = days[today.getDay()];
+// alert("Today is " + currentDay);
+
+
+// ==========================================
+// Question 4 Answer
+// ==========================================
+// var dayCheck = new Date().getDay();
+// if (dayCheck === 0 || dayCheck === 6) {
+    // document.write("It's Fun day<br><br>");
+// }
+
+
+// ==========================================
+// Question 5 Answer
+// ==========================================
+// var dateOfMonth = new Date().getDate();
+// if (dateOfMonth < 16) {
+    // document.write("First fifteen days of the month<br><br>");
+// } else {
+    // document.write("Last days of the month<br><br>");
+// }
+
+
+// ==========================================
+// Question 6 Answer
+// ==========================================
+// var d = new Date();
+// var millisecSince1970 = d.getTime();
+// minutesSince1970 = millisecSince1970 / (1000 * 60);
+
+// document.write("Current Date: " + d + "<br>");
+// document.write("Elapsed milliseconds since January 1, 1970: " + millisecSince1970 + "<br>");
+// document.write("Elapsed minutes since January 1, 1970: " + minutesSince1970 + "<br><br>");
+
+
+// ==========================================
+// Question 7 Answer
+// ==========================================
+// var currentHours = new Date().getHours();
+// if (currentHours < 12) {
+    // alert("Its AM");
+// } else {
+    // alert("It's PM");
+// }
+
+
+// ==========================================
+// Question 8 Answer
+// ==========================================
+// var laterDate = new Date("December 31, 2020");
+// document.write("Later date: " + laterDate + "<br><br>");
+
+
+// ==========================================
+// Question 9 Answer
+// ==========================================
+// var ramadanStart = new Date("June 18, 2015");
+// var currentTime = new Date();
+// var diffInMs = currentTime.getTime() - ramadanStart.getTime();
+// var daysPassed = Math.floor(diffInMs / (1000 * 60 * 60 * 24));
+// alert(daysPassed + " days have passed since 1st Ramadan, 2015");
+
+
+// ==========================================
+// Question 10 Answer
+// ==========================================
+// var refDate = new Date();
+// var start2015 = new Date("January 1, 2015");
+// var elapsedSeconds = Math.floor((refDate.getTime() - start2015.getTime()) / 1000);
+
+// document.write("On reference date " + refDate + ",<br>");
+// document.write(elapsedSeconds + " seconds had passed since beginning of 2015<br><br>");
+
+
+// ==========================================
+// Question 11 Answer
+// ==========================================
+// var dateObj = new Date();
+// document.write("current date: " + dateObj + "<br>");
+// var extractedHours = dateObj.getHours();
+// dateObj.setHours(extractedHours - 1);
+// document.write("1 hour ahead, it will be " + dateObj + "<br><br>");
+
+
+// ==========================================
+// Question 12 Answer
+// ==========================================
+// var currDate100 = new Date();
+// var currentYear = currDate100.getFullYear();
+// var pastDate = new Date();
+// pastDate.setFullYear(currentYear - 100);
+
+// alert("current date: " + currDate100 + "\n100 years back, it was " + pastDate);
+
+
+// ==========================================
+// Question 13 Answer
+// ==========================================
+// var userAge = +prompt("Enter your age:");
+// var thisYear = new Date().getFullYear();
+// var birthYear = thisYear - userAge;
+
+// document.write("Your age is " + userAge + "<br>");
+// document.write("Your birth year is " + birthYear + "<br><br>");
+
+
+// ==========================================
+// Question 14 Answer
+// ==========================================
+// var customerName = "ABC Customer";
+// var allMonths = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+// var billMonth = allMonths[new Date().getMonth()];
+// var numberOfUnits = 410;
+// var chargesPerUnit = 16;
+
+// var netAmountPayable = numberOfUnits * chargesPerUnit;
+// var latePaymentSurcharge = 350;
+// var grossAmountPayable = netAmountPayable + latePaymentSurcharge;
+
+// document.write("<h1>K-Electric Bill</h1>");
+// document.write("Customer Name: <b>" + customerName + "</b><br>");
+// document.write("Month: <b>" + billMonth + "</b><br>");
+// document.write("Number of units: <b>" + numberOfUnits + "</b><br>");
+// document.write("Charges per unit: <b>" + chargesPerUnit + "</b><br><br>");
+// document.write("Net Amount Payable (within Due Date): <b>" + netAmountPayable.toFixed(2) + "</b><br>");
+// document.write("Late payment surcharge: <b>" + latePaymentSurcharge.toFixed(2) + "</b><br>");
+// document.write("Gross Amount Payable (after Due Date): <b>" + grossAmountPayable.toFixed(2) + "</b><br>");

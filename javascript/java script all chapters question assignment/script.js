@@ -296,7 +296,7 @@
 // ==========================================
 // var dayCheck = new Date().getDay();
 // if (dayCheck === 0 || dayCheck === 6) {
-    // document.write("It's Fun day<br><br>");
+// document.write("It's Fun day<br><br>");
 // }
 
 
@@ -305,9 +305,9 @@
 // ==========================================
 // var dateOfMonth = new Date().getDate();
 // if (dateOfMonth < 16) {
-    // document.write("First fifteen days of the month<br><br>");
+// document.write("First fifteen days of the month<br><br>");
 // } else {
-    // document.write("Last days of the month<br><br>");
+// document.write("Last days of the month<br><br>");
 // }
 
 
@@ -328,9 +328,9 @@
 // ==========================================
 // var currentHours = new Date().getHours();
 // if (currentHours < 12) {
-    // alert("Its AM");
+// alert("Its AM");
 // } else {
-    // alert("It's PM");
+// alert("It's PM");
 // }
 
 
@@ -415,3 +415,410 @@
 // document.write("Net Amount Payable (within Due Date): <b>" + netAmountPayable.toFixed(2) + "</b><br>");
 // document.write("Late payment surcharge: <b>" + latePaymentSurcharge.toFixed(2) + "</b><br>");
 // document.write("Gross Amount Payable (after Due Date): <b>" + grossAmountPayable.toFixed(2) + "</b><br>");
+
+
+
+//chapter 31-34 Ends here
+
+
+//chapter 35-38 Starts here
+
+// 1. Write a function that displays current date & time in your browser.
+
+// answer
+
+
+// function displayCurrentDateTime() {
+//   var now = new Date();
+//   var output = now.toString().replace("Pakistan Standard Time" , "PKT");
+//   if (typeof document !== "undefined") {
+//     document.write(output + "<br>");
+//   }
+//   return output;
+// }
+
+// displayCurrentDateTime()
+
+// 2. Write a function that takes first & last name and then it greets the user using his full name.
+
+// answer
+
+
+// function greetUser() {
+//   var firstName = prompt("Enter your first name:");
+//   var lastName = prompt("Enter your last name:");
+
+//   var fullName = ((firstName || "") + " " + (lastName || "")).trim();
+//   var greeting = "Hello, " + fullName + "! Welcome.";
+
+//   document.write(greeting + "<br>");
+//   return greeting;
+// }
+
+// greetUser();
+
+
+// 3. Write a function that adds two numbers (input by user) and returns the sum of two numbers.
+
+// answer
+
+
+// function addTwoNumbers() {
+//   var num1 = Number(prompt("Enter first number:"));
+//   var num2 = Number(prompt("Enter second number:"));
+
+
+//   document.write("hello the sum of " + (num1) + " and" + " "  + (num2) + " " + "is " + (num1 + num2));
+// }
+
+// addTwoNumbers()
+
+// 4. Calculator:
+// Write a function that takes three arguments num1, num2 & operator & compute the desired operation.
+// Return and show the desired result in your browser.
+
+// answer
+
+
+// function calculator(num1, num2, operator) {
+//   var a = Number(num1);
+//   var b = Number(num2);
+//   var result;
+
+//   switch (operator) {
+//     case "+":
+//       result = a + b;
+//       break;
+//     case "-":
+//       result = a - b;
+//       break;
+//     case "*":
+//       result = a * b;
+//       break;
+//     case "/":
+//       result = b !== 0 ? a / b : "Cannot divide by zero";
+//       break;
+//     case "%":
+//       result = b !== 0 ? a % b : "Cannot divide by zero";
+//       break;
+//     default:
+//       result = "Invalid operator";
+//   }
+
+//   document.write("Result (" + a + " " + operator + " " + b + "): " + result + "<br>");
+//   return result;
+// }
+
+// var firstNum = prompt("Enter first number:");
+// var operatorInput = prompt("Enter operator (+, -, *, /, %):");
+// var secondNum = prompt("Enter second number:");
+
+
+// calculator(firstNum, secondNum, operatorInput);
+
+// 5. Write a function that squares its argument.
+
+// answer
+
+
+// function squareNumber(num) {
+//   var square = num * num;
+//   return square;
+// }
+
+// var userNum = Number(prompt("Enter a number to find its square:"));
+// var answer = squareNumber(userNum);
+
+// document.write("The square of " + userNum + " is " + answer + "<br>");
+
+// 6. Write a function that computes factorial of a number.
+
+
+// answer
+
+// function factorial(num) {
+//   if (num < 0 || isNaN(num)) {
+// return "Invalid input";
+//   }
+
+//   var result = 1;
+//   for (var i = 2; i <= num; i++) {
+// result = result * i;
+//   }
+
+//   return result;
+// }
+
+// var userNum = Number(prompt("Enter a number to find its factorial:"));
+// var ans = factorial(userNum);
+
+// document.write("Factorial of " + userNum + " is: " + ans + "<br>");
+
+// 7. Write a function that take start and end number as inputs & display counting in your browser.
+
+
+// function displayCounting(start, end) {
+//   var startNum = Number(start);
+//   var endNum = Number(end);
+
+//   if (start === null || end === null || start.trim() === "" || end.trim() === "" || isNaN(startNum) || isNaN(endNum)) {
+// var msg = "Please enter valid numbers only (not alphabets or empty input)!";
+// if (typeof document !== "undefined") {
+//   document.write(msg + "<br>");
+// }
+// return msg;
+//   }
+
+//   let output = "";
+
+//   if (startNum <= endNum) {
+// for (let i = startNum; i <= endNum; i++) {
+//   output += i + " ";
+// }
+//   } else {
+// for (let i = startNum; i >= endNum; i--) {
+//   output += i + " ";
+// }
+//   }
+
+//   if (typeof document !== "undefined") {
+// document.write(output.trim() + "<br>");
+//   }
+//   return output.trim();
+// }
+
+// var startingValue = prompt("Enter the starting value");
+// var endingValue = prompt("Enter the ending value to see the counting");
+
+// displayCounting(startingValue, endingValue);
+
+// 8. Write a nested function that computes hypotenuse of a right angle triangle.
+// Hypotenuse^2 = Base^2 + Perpendicular^2
+// Take base and perpendicular as inputs.
+// Outer function: calculateHypotenuse()
+// Inner function: calculateSquare()
+
+
+// answer
+
+// function calculateHypotenuse(base, perpendicular) {
+//   function calculateSquare(value) {
+//     return value * value;
+//   }
+
+//   var baseSq = calculateSquare(Number(base));
+//   var perpSq = calculateSquare(Number(perpendicular));
+//   var hypotenuse = Math.sqrt(baseSq + perpSq);
+
+//   return hypotenuse;
+// }
+
+// var baseInput = prompt("Enter the base of the right angle triangle:");
+// var perpInput = prompt("Enter the perpendicular of the right angle triangle:");
+
+
+// var result = calculateHypotenuse(baseInput, perpInput);
+// document.write("Hypotenuse is: " + result + "<br>");
+
+
+
+// 9. Write a function that calculates the area of a rectangle.
+// A = width * height
+// Pass width and height in following manner:
+// i. Arguments as value
+// ii. Arguments as variables
+
+// function calculateArea(width, height) {
+//   var area = width * height;
+//   return area;
+// }
+
+// var userWidth = prompt("Enter width of rectangle:");
+// var userHeight = prompt("Enter height of rectangle:");
+
+// if (
+//   userWidth === null ||
+//   userHeight === null ||
+//   userWidth.trim() === "" ||
+//   userHeight.trim() === "" ||
+//   isNaN(Number(userWidth)) ||
+//   isNaN(Number(userHeight))
+// ) {
+//   document.write("Please enter valid numbers only for width and height!<br>");
+// } else {
+//   var widthNum = Number(userWidth);
+//   var heightNum = Number(userHeight);
+
+
+//   var areaByValue = calculateArea(10, 5);
+//   document.write("Area (Arguments as value 10, 5): " + areaByValue + "<br>");
+
+
+//   var areaByVariable = calculateArea(widthNum, heightNum);
+//   document.write("Area (Arguments as variables): " + areaByVariable + "<br>");
+// }
+
+// 10. Write a JavaScript function that checks whether a passed string is palindrome or not?
+// A palindrome is word, phrase, or sequence that reads the same backward as forward, e.g., madam.
+
+
+// function isPalindrome(str) {
+//   var cleaned = str.toLowerCase().replace(/[^a-z0-9]/g, "");
+//   var reversed = cleaned.split("").reverse().join("");
+//   return cleaned === reversed;
+// }
+
+// var userInput = prompt("Enter a word or phrase to check if it is a palindrome:");
+
+// if (userInput === null || userInput.trim() === "") {
+//   document.write("Please enter some text!<br>");
+// } else {
+//   var result = isPalindrome(userInput);
+
+//   if (result) {
+//     document.write('"' + userInput + '" is a palindrome.<br>');
+//   } else {
+//     document.write('"' + userInput + '" is NOT a palindrome.<br>');
+//   }
+// }
+
+// 11. Write a JavaScript function that accepts a string as a parameter and
+// converts the first letter of each word of the string in upper case.
+// EXAMPLE STRING : 'the quick brown fox'
+// EXPECTED OUTPUT : 'The Quick Brown Fox'
+
+// answer
+
+
+
+
+
+// function capitalizeWords(str) {
+    // return str
+        // .split(" ")
+        // .map(function (word) {
+            // return word.length > 0 ? word[0].toUpperCase() + word.slice(1) : "";
+        // })
+        // .join(" ");
+// }
+
+// var userText = prompt("Enter a sentence (e.g., the quick brown fox):");
+
+// if (userText === null || userText.trim() === "") {
+    // document.write("Apko sentence likhna tha! Khali input allowed nahi hai.<br>");
+// } else if (/\d/.test(userText)) {
+    // document.write("Apko sentence likhna tha! Numbers allowed nahi hain.<br>");
+// } else if (!/^[A-Za-z\s]+$/.test(userText)) {
+    // document.write("Apko sentence likhna tha! special characters allowed hain.<br>");
+// } else {
+    // var result = capitalizeWords(userText);
+    // document.write("Original: " + userText + "<br>");
+    // document.write("Converted: " + result + "<br>");
+// }
+
+// 12. Write a JavaScript function that accepts a string as a parameter and
+// find the longest word within the string.
+// EXAMPLE STRING : 'Web Development Tutorial'
+// EXPECTED OUTPUT : 'Development'
+
+
+// function findLongestWord(str) {
+//   var words = str.split(/\s+/);
+//   var longest = "";
+
+//   for (var i = 0; i < words.length; i++) {
+    // var cleanWord = words[i].replace(/[^a-zA-Z0-9]/g, "");
+    // if (cleanWord.length > longest.length) {
+    //   longest = cleanWord;
+    // }
+//   }
+
+//   return longest;
+// }
+
+// var userSentence = prompt("Enter a sentence to find the longest word (e.g., Web Development Tutorial):");
+
+// if (userSentence === null || userSentence.trim() === "") {
+//   document.write("Please enter a valid sentence!<br>");
+// } else {
+//   var longestWord = findLongestWord(userSentence);
+//   document.write("Original String: " + userSentence + "<br>");
+//   document.write("Longest Word: " + longestWord + "<br>");
+// }
+
+// 13. Write a JavaScript function that accepts two arguments, a string and a letter and
+// the function will count the number of occurrences of the specified letter within the string.
+// Sample arguments : 'JSResourceS.com', 'o'
+
+
+
+// function countOccurrences(str, letter) {
+//   var count = 0;
+//   for (var i = 0; i < str.length; i++) {
+//     if (str[i] === letter) {
+//       count++;
+//     }
+//   }
+//   return count;
+// }
+
+// var inputStr = prompt("Enter a string (e.g., JSResourceS.com):");
+// var inputLetter = prompt("Enter a single letter to count (e.g., o):");
+
+// if (
+//   inputStr === null ||
+//   inputLetter === null ||
+//   inputStr.trim() === "" ||
+//   inputLetter.length !== 1
+// ) {
+//   document.write("Please enter a valid string and a single character/letter!<br>");
+// } else {
+//   var occurrences = countOccurrences(inputStr, inputLetter);
+//   document.write("String: " + inputStr + "<br>");
+//   document.write("Letter: '" + inputLetter + "'<br>");
+//   document.write("Occurrences: " + occurrences + "<br>");
+// }
+
+// 14. The Geometrizer
+// Create 2 functions that calculate properties of a circle, using the definitions here.
+// Create a function called calcCircumference:
+// - Pass the radius to the function.
+// - Calculate the circumference based on the radius, and output "The circumference is NN".
+// Create a function called calcArea:
+// - Pass the radius to the function.
+// - Calculate the area based on the radius, and output "The area is NN".
+// Circumference of circle = 2 * pi * r
+// Area of circle = pi * r^2
+
+
+// answer
+
+// function calcCircumference(radius) {
+//   var circumference = 2 * Math.PI * radius;
+//   document.write("The circumference is " + circumference.toFixed(2) + "<br>");
+//   return circumference;
+// }
+
+// function calcArea(radius) {
+//   var area = Math.PI * radius * radius;
+//   document.write("The area is " + area.toFixed(2) + "<br>");
+//   return area;
+// }
+
+// var userRadius = prompt("Enter the radius of the circle:");
+
+// if (
+//   userRadius === null ||
+//   userRadius.trim() === "" ||
+//   isNaN(Number(userRadius)) ||
+//   Number(userRadius) <= 0
+// ) {
+//   document.write("Please enter a valid positive number for radius!<br>");
+// } else {
+//   var radiusNum = Number(userRadius);
+//   calcCircumference(radiusNum);
+//   calcArea(radiusNum);
+// }
+
+
+//chapter 35-38 Ends here

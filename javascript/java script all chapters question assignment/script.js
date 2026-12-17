@@ -822,3 +822,343 @@
 
 
 //chapter 35-38 Ends here
+
+//chapter 39-42 starts here
+
+
+
+// ==========================================
+// QUESTION 1
+// Custom function to calculate power (a, b)
+// ==========================================
+
+// function power(a, b) {
+//     var result = 1;
+
+//     for (var i = 1; i <= b; i++) {
+//         result = result * a;
+//     }
+
+//     return result;
+// }
+
+// var a = +prompt("Enter base number:");
+// var b = +prompt("Enter power:");
+
+// alert("Answer: " + power(a, b));
+
+
+// ==========================================
+// QUESTION 2
+// Check whether a year is leap year or not
+// ==========================================
+
+// function checkLeapYear(year) {
+
+//     if (year % 400 === 0) {
+//         return "Leap Year";
+//     }
+//     else if (year % 100 === 0) {
+//         return "Not a Leap Year";
+//     }
+//     else if (year % 4 === 0) {
+//         return "Leap Year";
+//     }
+//     else {
+//         return "Not a Leap Year";
+//     }
+// }
+
+// var year = +prompt("Enter a year:");
+
+// alert(checkLeapYear(year));
+
+
+// ==========================================
+// QUESTION 3
+// Calculate area of triangle using 2 functions
+// ==========================================
+
+// function calculateS(a, b, c) {
+//     var S = (a + b + c) / 2;
+//     return S;
+// }
+
+// function calculateArea(a, b, c) {
+
+//     var S = calculateS(a, b, c);
+
+//     var area = Math.sqrt(
+//         S * (S - a) * (S - b) * (S - c)
+//     );
+
+//     return area;
+// }
+
+// var sideA = +prompt("Enter first side:");
+// var sideB = +prompt("Enter second side:");
+// var sideC = +prompt("Enter third side:");
+
+// var triangleArea = calculateArea(sideA, sideB, sideC);
+
+// alert("Area of Triangle: " + triangleArea);
+
+
+// ==========================================
+// QUESTION 4
+// Average and percentage using 3 functions
+// ==========================================
+
+// function calculateAverage(m1, m2, m3) {
+
+//     var total = m1 + m2 + m3;
+
+//     var average = total / 3;
+
+//     return average;
+// }
+
+// function calculatePercentage(m1, m2, m3) {
+
+//     var obtainedMarks = m1 + m2 + m3;
+
+//     var totalMarks = 300;
+
+//     var percentage = (obtainedMarks / totalMarks) * 100;
+
+//     return percentage;
+// }
+
+// function mainFunction() {
+
+//     var marks1 = +prompt("Enter marks of subject 1:");
+//     var marks2 = +prompt("Enter marks of subject 2:");
+//     var marks3 = +prompt("Enter marks of subject 3:");
+
+//     var average = calculateAverage(marks1, marks2, marks3);
+
+//     var percentage = calculatePercentage(marks1, marks2, marks3);
+
+//     alert("Average: " + average);
+
+//     alert("Percentage: " + percentage + "%");
+// }
+
+// mainFunction();
+
+
+// ==========================================
+// QUESTION 5
+// Custom indexOf function for single character
+// ==========================================
+
+// function customIndexOf(text, character) {
+
+//     for (var i = 0; i < text.length; i++) {
+
+//         if (text.charAt(i) === character) {
+//             return i;
+//         }
+//     }
+
+//     return -1;
+// }
+
+// var text = prompt("Enter a word or sentence:");
+
+// var character = prompt("Enter a character to find:");
+
+// var result = customIndexOf(text, character);
+
+// alert("Character index: " + result);
+
+
+// ==========================================
+// QUESTION 6
+// Delete all vowels from a sentence
+// ==========================================
+
+// function removeVowels(sentence) {
+
+//     var result = "";
+
+//     for (var i = 0; i < sentence.length; i++) {
+
+//         var character = sentence.charAt(i);
+
+//         if (
+//             character !== "a" &&
+//             character !== "e" &&
+//             character !== "i" &&
+//             character !== "o" &&
+//             character !== "u" &&
+//             character !== "A" &&
+//             character !== "E" &&
+//             character !== "I" &&
+//             character !== "O" &&
+//             character !== "U"
+//         ) {
+
+//             result = result + character;
+
+//         }
+//     }
+
+//     return result;
+// }
+
+// var sentence = prompt("Enter a sentence (maximum 25 characters):");
+
+// alert("Sentence without vowels: " + removeVowels(sentence));
+
+
+// ==========================================
+// QUESTION 7
+// Count two vowels in succession using switch
+// ==========================================
+
+// function countVowels(sentence) {
+
+//     var count = 0;
+
+//     for (var i = 0; i < sentence.length - 1; i++) {
+
+//         var pair = sentence.charAt(i) + sentence.charAt(i + 1);
+
+//         switch (pair) {
+
+//             case "aa":
+//             case "ae":
+//             case "ai":
+//             case "ao":
+//             case "au":
+
+//             case "ea":
+//             case "ee":
+//             case "ei":
+//             case "eo":
+//             case "eu":
+
+//             case "ia":
+//             case "ie":
+//             case "ii":
+//             case "io":
+//             case "iu":
+
+//             case "oa":
+//             case "oe":
+//             case "oi":
+//             case "oo":
+//             case "ou":
+
+//             case "ua":
+//             case "ue":
+//             case "ui":
+//             case "uo":
+//             case "uu":
+
+//                 count++;
+//                 break;
+//         }
+//     }
+
+//     return count;
+// }
+
+// var sentence = prompt("Enter a sentence:");
+
+// var totalVowels = countVowels(sentence.toLowerCase());
+
+// alert("Total successive vowel pairs: " + totalVowels);
+
+
+// ==========================================
+// QUESTION 8
+// Convert distance into meters, feet,
+// inches and centimeters using 4 functions
+// ==========================================
+
+// function convertToMeters(km) {
+
+//     return km * 1000;
+// }
+
+// function convertToFeet(km) {
+
+//     return km * 3280.84;
+// }
+
+// function convertToInches(km) {
+
+//     return km * 39370.1;
+// }
+
+// function convertToCentimeters(km) {
+
+//     return km * 100000;
+// }
+
+// var distance = +prompt("Enter distance in kilometers:");
+
+// alert("Meters: " + convertToMeters(distance));
+
+// alert("Feet: " + convertToFeet(distance));
+
+// alert("Inches: " + convertToInches(distance));
+
+// alert("Centimeters: " + convertToCentimeters(distance));
+
+
+// ==========================================
+// QUESTION 9
+// Calculate overtime pay of employees
+// Rs. 12 per hour above 40 hours
+// ==========================================
+
+// var employees = +prompt("Enter number of employees:");
+
+// for (var i = 1; i <= employees; i++) {
+
+//     var hours = +prompt("Enter working hours of employee " + i + ":");
+
+//     var overtimePay = 0;
+
+//     if (hours > 40) {
+
+//         var overtimeHours = hours - 40;
+
+//         overtimePay = overtimeHours * 12;
+
+//     }
+
+//     alert(
+//         "Employee " + i +
+//         "\nOvertime Pay: Rs. " + overtimePay
+//     );
+// }
+
+
+// ==========================================
+// QUESTION 10
+// Calculate currency notes of 100, 50 and 10
+// ==========================================
+
+// var amount = +prompt("Enter amount in hundreds:");
+
+// var hundredNotes = Math.floor(amount / 100);
+
+// var remainingAmount = amount % 100;
+
+// var fiftyNotes = Math.floor(remainingAmount / 50);
+
+// remainingAmount = remainingAmount % 50;
+
+// var tenNotes = Math.floor(remainingAmount / 10);
+
+// alert(
+//     "100 Notes: " + hundredNotes +
+//     "\n50 Notes: " + fiftyNotes +
+//     "\n10 Notes: " + tenNotes
+// );
+
+//chapter 39-42 Ends here
